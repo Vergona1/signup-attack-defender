@@ -1,0 +1,16 @@
+[Unit]
+Description=Gmail sign-up attack defender
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Change YOUR_VPS_USER to the Linux user that owns /opt/signup-defender
+User=YOUR_VPS_USER
+WorkingDirectory=/opt/signup-defender
+ExecStart=/opt/signup-defender/venv/bin/python -u /opt/signup-defender/signup_attack_defender.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

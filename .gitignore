@@ -1,0 +1,12 @@
+# Secrets and runtime data: never commit these
+credentials.json
+token.json
+state.json
+state.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

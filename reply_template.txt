@@ -1,0 +1,22 @@
+Hello,
+
+I am the owner of the Gmail inbox that receives mail sent to {fraud_email}.
+
+I am currently the victim of a "sign-up bombing" attack: someone is
+mass-registering my email address on hundreds of websites and mailing lists
+in order to flood my inbox. I did NOT create an account with you or subscribe
+to your mailing list.
+
+Please do the following:
+  1. Remove {fraud_email} from ALL of your mailing lists and marketing emails.
+  2. Close and delete any account registered with {fraud_email}.
+  3. Do not send any further email to this address.
+
+Fraudulent email address used to register (for your records):
+    {fraud_email}
+
+(Gmail ignores periods in addresses, so {fraud_email} is delivered to my
+inbox even though it is not an address I gave you.)
+
+This is an automated message sent because of the volume of fraudulent
+sign-ups. Thank you for your help.
